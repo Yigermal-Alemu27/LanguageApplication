@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ቃል መጽሐፍ</string>
+    <string name="home_title">የእንግሊዝኛ፣ አማርኛ እና አዊንኛ ቃላትን ተማር</string>
+    <string name="learn_from">ቃሉን የማየው በ</string>
+    <string name="learn_to">መልሱን የምሰጠው በ</string>
+    <string name="choose_different">እባክዎ ሁለት የተለያዩ ቋንቋዎችን ይምረጡ</string>
+    <string name="btn_topics">ርዕሶችና ቃላት</string>
+    <string name="btn_flash">ፍላሽ ካርዶች</string>
+    <string name="btn_quiz">ፈተና</string>
+    <string name="btn_history">የውጤት ታሪክ</string>
+    <string name="btn_add">የራሴን ቃል ጨምር</string>
+    <string name="switch_language">English</string>
+
+    <string-array name="languages">
+        <item>እንግሊዝኛ</item>
+        <item>አማርኛ</item>
+        <item>አዊንኛ</item>
+    </string-array>
+
+    <string name="title_topics">ርዕስ ይምረጡ</string>
+    <string name="title_flash_topics">የሚለማመዱትን ርዕስ ይምረጡ</string>
+    <string name="title_quiz_topics">የፈተና ርዕስ ይምረጡ</string>
+    <string name="all_topics">ሁሉም ርዕሶች</string>
+
+    <string name="search_hint">ቃል ፈልግ…</string>
+    <string name="btn_start_flash">ፍላሽ ካርድ</string>
+    <string name="btn_start_fav">★ ተወዳጆች</string>
+    <string name="btn_start_quiz">ፈተና</string>
+    <string name="fav_add">ወደ ተወዳጆች ጨምር</string>
+    <string name="fav_remove">ከተወዳጆች አውጣ</string>
+    <string name="delete_word">ቃሉን ሰርዝ</string>
+    <string name="cancel">ተው</string>
+    <string name="deleted">ተሰርዟል</string>
+    <string name="no_words">ለዚህ ምርጫ በሁለቱም ቋንቋ ያሉ ቃላት የሉም። አዊንኛ ከመረጡ መጀመሪያ የአዊንኛ ቃላትን ይጨምሩ (በዋና ገጽ ቃል ከፍተው «አዊንኛ ጨምር ወይም አስተካክል» ይንኩ)።</string>
+
+    <string name="tap_to_flip">ለመገልበጥ ካርዱን ይንኩ</string>
+    <string name="listen">አዳምጥ</string>
+    <string name="speak">ተናገር</string>
+    <string name="knew_it">አውቄዋለሁ</string>
+    <string name="not_yet">ገና አላወቅሁትም</string>
+    <string name="progress">%1$d / %2$d</string>
+    <string name="flash_done">ጨርሰዋል! ከ%2$d ቃላት %1$dኙን ያውቃሉ።</string>
+    <string name="speak_prompt">መልሱን ይናገሩ</string>
+    <string name="heard">የሰማሁት፦ %1$s</string>
+    <string name="correct_msg">ትክክል!</string>
+    <string name="wrong_msg">ትክክል አይደለም። መልሱ፦ %1$s</string>
+    <string name="no_recognizer">በዚህ ስልክ የድምፅ መለያ አገልግሎት አልተገኘም።</string>
+    <string name="no_voice_awngi">ለአዊንኛ የድምፅ መለያ የለም። ቃሉን ጮክ ብለው ይናገሩ፣ ከዚያ መልሱን በካርዱ ላይ ራስዎ ይፈትሹ።</string>
+    <string name="tts_not_ready">የድምፅ አንባቢው ገና ዝግጁ አይደለም።</string>
+    <string name="tts_lang_missing">የዚህ ቋንቋ ድምፅ በስልክዎ ላይ አልተጫነም።</string>
+
+    <string name="question_of">ጥያቄ %1$d ከ %2$d</string>
+    <string name="what_means">የዚህ ቃል ትርጉም ምንድን ነው?</string>
+    <string name="correct">ትክክል!</string>
+    <string name="wrong">ስህተት። ትክክለኛው መልስ፦ %1$s</string>
+
+    <string name="your_score">ውጤትዎ</string>
+    <string name="score_fmt">%1$d / %2$d</string>
+    <string name="msg_great">በጣም ጥሩ!</string>
+    <string name="msg_good">ጥሩ ነው፣ ይቀጥሉ!</string>
+    <string name="msg_keep">ተጨማሪ ይለማመዱ፣ ይሻሻላሉ!</string>
+    <string name="share">አጋራ</string>
+    <string name="share_text">በቃል መጽሐፍ የ%3$s ርዕስ ፈተና %1$d/%2$d አግኝቻለሁ!</string>
+    <string name="try_again">እንደገና ሞክር</string>
+    <string name="home">ዋና ገጽ</string>
+
+    <string name="history_title">የውጤት ታሪክ</string>
+    <string name="best_score">ከፍተኛ ውጤት፦ %1$d%%</string>
+    <string name="no_history">እስካሁን ምንም ፈተና አልተሰራም።</string>
+
+    <string name="add_title">ቃል ጨምር</string>
+    <string name="topic_label">ርዕስ</string>
+    <string name="hint_english">እንግሊዝኛ</string>
+    <string name="hint_amharic">አማርኛ</string>
+    <string name="hint_awngi">አዊንኛ</string>
+    <string name="save">አስቀምጥ</string>
+    <string name="saved">ተቀምጧል</string>
+    <string name="need_two">ቢያንስ በሁለት ቋንቋዎች ይሙሉ።</string>
+
+    <string name="nav_open">ሜኑ ክፈት</string>
+    <string name="nav_close">ሜኑ ዝጋ</string>
+    <string name="nav_header_sub">English ⇄ አማርኛ ⇄ Awngi</string>
+    <string name="swap_symbol">⇄</string>
+    <string name="menu_home">የመዝገበ ቃላት መነሻ</string>
+    <string name="menu_words_book">የቃላት መጽሐፍ</string>
+    <string name="menu_history">የፍለጋ ታሪክ</string>
+    <string name="menu_favourites">ተወዳጅ ቃላት</string>
+    <string name="menu_phrases">አስፈላጊ ሐረጎች</string>
+    <string name="menu_verbs">በብዛት የሚያገለግሉ ግሶች</string>
+    <string name="menu_about">ስለ መተግበሪያው</string>
+    <string name="menu_exit">ውጣ</string>
+    <string name="search_hint_dict">በማንኛውም ቋንቋ ቃል ይፈልጉ…</string>
+    <string name="search_empty_hint">ትርጉሙን ለማየት ከላይ ቃል ይጻፉ።</string>
+    <string name="not_found">ቃሉ አልተገኘም። «የራሴን ቃል ጨምር» በመጠቀም መጨመር ይችላሉ።</string>
+    <string name="pos_label">የቃል አይነት፦ %1$s</string>
+    <string name="all_translations">ሁሉም ትርጉሞች</string>
+    <string name="not_added_yet">ገና አልተጨመረም</string>
+    <string name="edit_awngi">አዊንኛ ጨምር ወይም አስተካክል</string>
+    <string name="edit_awngi_title">የ%1$s አዊንኛ ቃል</string>
+    <string name="example_label">በእንግሊዝኛ ምሳሌ ዓረፍተ ነገር፦</string>
+    <string name="definition_label">ትርጓሜ</string>
+    <string name="synonyms_label">ተመሳሳይ ቃላት</string>
+    <string name="copy">ቅዳ</string>
+    <string name="copied">ተቀድቷል</string>
+    <string name="fav_added">ወደ ተወዳጆች ተጨምሯል</string>
+    <string name="fav_removed">ከተወዳጆች ተወግዷል</string>
+    <string name="history_empty">እስካሁን ምንም ፍለጋ የለም።</string>
+    <string name="fav_empty">እስካሁን ተወዳጅ ቃል የለም። በቃል ላይ ያለውን ልብ ይንኩ።</string>
+    <string name="list_empty">የሚታይ ነገር የለም።</string>
+    <string name="about_title">ስለ ቃል መጽሐፍ</string>
+    <string name="about_text">ቃል መጽሐፍ የእንግሊዝኛ፣ የአማርኛ እና የአዊንኛ ቃላትን ያለ ኢንተርኔት ለመማር ይረዳል።\n\nቃላትን ይፈልጉ፣ ያዳምጡ፣ በፍላሽ ካርዶችና በፈተናዎች ይለማመዱ፣ የራስዎንም ቃላት ይጨምሩ።\n\nስሪት 2.0</string>
+    <string name="ok">እሺ</string>
+    <string name="tts_dialog_title">ድምፅ አልተገኘም</string>
+    <string name="tts_dialog_msg">ይህ ስልክ ለዚህ ቋንቋ የድምፅ አንባቢ ድምፅ የለውም፤ ስለዚህ ቃሉን ጮክ ብሎ ማንበብ አይችልም። አማርኛን የሚደግፍ ነጻ ሞተር (ለምሳሌ eSpeak NG) ይጫኑ፤ መተግበሪያው በራሱ ይጠቀምበታል። በድምፅ ቅንብሮች ውስጥም መምረጥ ይችላሉ።</string>
+    <string name="tts_dialog_short">በዚህ ስልክ ለዚህ ቋንቋ ድምፅ የለም።</string>
+    <string name="open_voice_settings">የድምፅ ቅንብሮች</string>
+    <string name="install_voice_data">የአማርኛ ድምፅ ያግኙ (eSpeak NG)</string>
+    <string name="no_recording">ለዚህ ቃል የድምፅ ቅጂ ገና የለም። ለመቅዳት ከቃሉ አጠገብ ያለውን የማይክሮፎን አዶ ይንኩ።</string>
+
+    <string name="record">ቅዳ</string>
+    <string name="menu_recordings">የእኔ ቅጂዎች</string>
+    <string name="rec_start">በመቅዳት ላይ… ቃሉን ይናገሩ፤ ለማቆም ማይክሮፎኑን እንደገና ይንኩ።</string>
+    <string name="rec_saved">ቅጂው ተቀምጧል። ለመስማት የድምፅ ማጉያውን ይንኩ።</string>
+    <string name="rec_failed">መቅዳት መጀመር አልተቻለም።</string>
+    <string name="rec_too_short">ቅጂው በጣም አጭር ነው። እባክዎ እንደገና ይሞክሩ።</string>
+    <string name="rec_no_text">ይህ ቃል በዚያ ቋንቋ ገና ጽሑፍ የለውም፤ ስለዚህ መቅዳት አይቻልም።</string>
+    <string name="mic_denied">ድምፅዎን ለመቅዳት የማይክሮፎን ፈቃድ ያስፈልጋል።</string>
+    <string name="rec_delete_title">ይህን ቅጂ ይሰረዝ?</string>
+    <string name="rec_delete">ሰርዝ</string>
+    <string name="rec_deleted">ቅጂው ተሰርዟል</string>
+    <string name="no_rec_to_delete">የሚሰረዝ ቅጂ የለም።</string>
+
+    <string name="mic_rationale_title">የማይክሮፎን ፈቃድ</string>
+    <string name="mic_rationale_msg">ቃል መጽሐፍ የራስዎን የቃል አጠራር ቀድቶ በስልክዎ ላይ ከመስመር ውጭ ለማስቀመጥ የማይክሮፎን ፈቃድ ይፈልጋል።</string>
+    <string name="speak_rationale_msg">ቃል መጽሐፍ የፍላሽ ካርድ መልስዎን በድምፅ ተናግረው ትክክል መሆኑን ለመፈተሽ የማይክሮፎን ፈቃድ ይፈልጋል።</string>
+    <string name="mic_denied_settings">የማይክሮፎን ፈቃድ ጠፍቷል። ይህን አገልግሎት ለመጠቀም በመተግበሪያው ቅንብሮች ውስጥ ማይክሮፎንን ያብሩ።</string>
+    <string name="open_settings">ቅንብሮችን ክፈት</string>
+    <string name="allow">ፍቀድ</string>
+    <string name="no_share_app">ጽሑፍ ለማጋራት የሚያገለግል መተግበሪያ በዚህ ስልክ ላይ አልተገኘም።</string>
+    <string name="no_browser_app">ይህን አገናኝ ለመክፈት የሚያገለግል መተግበሪያ በዚህ ስልክ ላይ አልተገኘም።</string>
+    <string name="menu_reminder">የዕለት ተዕለት የጥናት ማስታወሻ</string>
+    <string name="reminder_on">የዕለት ተዕለት ማስታወሻ በምሽት 1:00 ሰዓት ላይ በርቷል።</string>
+    <string name="reminder_off">የዕለት ተዕለት ማስታወሻ ጠፍቷል።</string>
+    <string name="notif_rationale_title">የማሳወቂያ ፈቃድ</string>
+    <string name="notif_rationale_msg">ቃል መጽሐፍ የዕለት ተዕለት የጥናት ማስታወሻ እንዲልክዎ የማሳወቂያ ፈቃድ ይፍቀዱ።</string>
+    <string name="notif_denied">የዕለት ተዕለት የጥናት ማስታወሻ ለማሳየት የማሳወቂያ ፈቃድ ያስፈልጋል።</string>
+    <string name="reminder_channel_name">የዕለት ተዕለት የጥናት ማስታወሻ</string>
+    <string name="reminder_notif_title">ቃል መጽሐፍን የመለማመጃ ሰዓት ደርሷል!</string>
+    <string name="reminder_notif_text">ተከታታይ ልምምድዎን ይቀጥሉ — ዛሬ ጥቂት የእንግሊዝኛ፣ አማርኛ እና አዊንኛ ቃላትን ይከልሱ።</string>
+</resources>

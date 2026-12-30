@@ -1,0 +1,214 @@
+# WordBook vocabulary file (UTF-8). One entry per line, fields separated by the | character:
+# kind|topic|english|amharic|awngi|part of speech|def_en|ex_en|syn_en|def_am|ex_am|syn_am|def_awn|ex_awn|syn_awn
+# kind: W = word, P = phrase, V = verb. topic: Greetings, School, Market or Health (leave empty for P and V)
+# After you change this file: bump DB_VERSION in DBHelper.java (or uninstall the app) and run it again.
+W|Greetings|Hello|ሰላም|ሰላም|interj|A word used to greet someone.|Hello, how are you today?|hi,greetings|ሰውን ለመሰላም የሚያገለግል ቃል።|ሰላም፣ ዛሬ እንዴት ነዎት?|ታዲያስ,ሰላምታ|||
+W|Greetings|Good morning|እንደምን አደሩ|ዋቺን|phrase|A greeting used in the morning.|Good morning, teacher!|morning greeting|ጠዋት የሚባል ሰላምታ።|እንደምን አደሩ፣ መምህር!|የጠዋት ሰላምታ|||
+W|Greetings|Good night|ደህና እደሩ|ቻን|phrase|A farewell said before going to sleep.|Good night, see you tomorrow.|sleep well|ከመተኛት በፊት የሚባል መሰናበቻ።|ደህና እደሩ፣ ነገ እንገናኝ።|መልካም ሌሊት|||
+W|Greetings|Thank you|አመሰግናለሁ|አሜሴጌኔ|phrase|Words used to show that you are grateful.|Thank you for your help.|thanks,much obliged|ምስጋናን ለመግለጽ የሚባል ቃል።|ስለ እርዳታዎ አመሰግናለሁ።|ምስጋና,እጅግ አመሰግናለሁ|||
+W|Greetings|Please|እባክዎ|አዴራን|adv|A polite word used when asking for something.|Please open the door.|kindly|አንድ ነገር በትህትና ለመጠየቅ የሚያገለግል ቃል።|እባክዎ በሩን ይክፈቱ።|በትህትና,አደራ|||
+W|Greetings|Goodbye|ደህና ሁኑ|ዴካ አቓን|interj|A word said when someone leaves.|Goodbye, see you soon.|farewell,bye|ሰው ሲሄድ የሚባል የመሰናበቻ ቃል።|ደህና ሁኑ፣ በቅርቡ እንገናኛለን።|ቻው,መልካም ጉዞ|||
+W|Greetings|Yes|አዎ|ይጋ|adv|A word used to agree or to say that something is true.|Yes, I understand.|yeah,sure|መስማማትን ወይም እውነት መሆኑን ለመግለጽ የሚያገለግል ቃል።|አዎ፣ ገብቶኛል።|እሺ,በእርግጥ|||
+W|Greetings|No|አይ|አይ|adv|A word used to disagree or to refuse.|No, thank you.|nope|አለመስማማትን ወይም አለመቀበልን ለመግለጽ የሚያገለግል ቃል።|አይ፣ አመሰግናለሁ።|አይደለም,በፍጹም|||
+W|Greetings|Welcome|እንኳን ደህና መጡ|አዲናስ(እንኮ ዴካ ቲንቱናስ)|interj|A friendly greeting for someone who arrives.|Welcome to our school.|greetings|ለሚመጣ ሰው የሚቀርብ ወዳጃዊ ሰላምታ።|ወደ ትምህርት ቤታችን እንኳን ደህና መጡ።|ሰላምታ,በሰላም መጡ|||
+W|Greetings|Sorry|ይቅርታ|ይቅርቴ|adj|Used to say that you feel regret.|Sorry, I am late.|apologies,pardon|ጸጸትን ወይም ይቅርታ መጠየቅን ለመግለጽ የሚያገለግል ቃል።|ይቅርታ፣ አረፈድኩ።|አዝናለሁ,ይቅር በሉኝ|||
+W|School|Book|መጽሐፍ|መፃፍ|n|A set of printed pages bound together for reading.|I read a book every week.|volume,text|ለንባብ የተዘጋጁ የታተሙ ገጾች ስብስብ።|በየሳምንቱ አንድ መጽሐፍ አነባለሁ።|ድርሳን,መዝገብ|||
+W|School|Pen|ብዕር|እስክርቢቱ|n|A tool with ink used for writing.|Please give me a pen.|ballpoint|በቀለም ለመጻፍ የሚያገለግል መሣሪያ።|እባክዎ ብዕር ይስጡኝ።|እስክሪብቶ|||
+W|School|Pencil|እርሳስ|እርሳስ|n|A thin tool made of graphite used for writing or drawing.|She wrote the answer with a pencil.|ለመጻፍ ወይም ለመሳል የሚያገለግል ቀጭን መሣሪያ።|መልሱን በእርሳስ ጻፈች።||||
+W|School|Teacher|መምህር|ክንትፃንቲ|n|A person who teaches students.|The teacher explained the lesson.|instructor,tutor|ተማሪዎችን የሚያስተምር ሰው።|መምህሩ ትምህርቱን አብራሩ።|አስተማሪ,አሰልጣኝ|||
+W|School|Student|ተማሪ|ክንታንቲ|n|A person who studies at a school or university.|Every student has a notebook.|pupil,learner|በትምህርት ቤት ወይም በዩኒቨርሲቲ የሚማር ሰው።|እያንዳንዱ ተማሪ ደብተር አለው።|ተማሪዋ,ሰልጣኝ|||
+W|School|Classroom|ክፍል|ቤን|n|A room where students are taught.|The classroom is clean.|room|ተማሪዎች የሚማሩበት ክፍል።|የመማሪያ ክፍሉ ንጹህ ነው።|መማሪያ ክፍል|||
+W|School|Exam|ፈተና|ፍታኒ|n|A formal test of knowledge.|We have an exam on Monday.|test,assessment|የእውቀት መለኪያ መደበኛ ምርመራ።|ሰኞ ዕለት ፈተና አለን።|ምዘና,ሙከራ|||
+W|School|Lesson|ትምህርት|ክንቲ|n|A period of teaching, or something to be learned.|Today the lesson is about animals.|class,course|የማስተማሪያ ክፍለ ጊዜ ወይም የሚማር ርዕስ።|የዛሬው ትምህርት ስለ እንስሳት ነው።|ክፍለ ጊዜ,ርዕሰ ትምህርት|||
+W|School|Notebook|ደብተር|ደብተር|n|A book of blank pages for writing notes.|I write my homework in my notebook.|exercise book|ማስታወሻ ለመጻፍ የሚያገለግል ባዶ ገጾች ያሉት መጽሐፍ።|የቤት ስራዬን በደብተሬ ላይ እጽፋለሁ።|የመጻፊያ ደብተር|||
+W|School|School|ትምህርት ቤት|ክንቲ ግና|n|A place where children go to learn.|My school is near the river.|academy|ልጆች ለመማር የሚሄዱበት ቦታ።|ትምህርት ቤቴ ከወንዙ አጠገብ ነው።|ተቋም,የትምህርት ተቋም|||
+W|Market|Market|ገበያ|ጌቤል|n|A place where people buy and sell goods.|We buy vegetables at the market.|bazaar,marketplace|ሰዎች እቃዎችን የሚገዙበትና የሚሸጡበት ቦታ።|አትክልቶችን ከገበያ እንገዛለን።|የንግድ ቦታ,መሸጫ|||
+W|Market|Price|ዋጋ|ወይሚ|n|The amount of money needed to buy something.|What is the price of this bag?|cost|አንድን ነገር ለመግዛት የሚያስፈልግ የገንዘብ መጠን።|የዚህ ቦርሳ ዋጋ ስንት ነው?|ክፍያ,ተመን|||
+W|Market|Money|ገንዘብ|ጌንዜብ|n|Coins and notes used to pay for things.|I saved some money.|cash,currency|ለግብይት መክፈያ የሚያገለግል ሳንቲምና ብር።|ጥቂት ገንዘብ ቆጠብኩ።|ብር,ገንዘብ|||
+W|Market|Cheap|ርካሽ|ቕፂ|adj|Low in price.|This shirt is cheap.|inexpensive|ዋጋው ዝቅተኛ የሆነ።|ይህ ሸሚዝ ርካሽ ነው።|ዝቅተኛ ዋጋ,ተመጣጣኝ|||
+W|Market|Expensive|ውድ|ክብሪ|adj|High in price.|That phone is too expensive.|costly,pricey|ዋጋው ከፍተኛ የሆነ።|ያ ስልክ በጣም ውድ ነው።|ከፍተኛ ዋጋ,ዋጋማ|||
+W|Market|Bread|ዳቦ|ቱሼ|n|A food made from flour and baked in an oven.|I eat bread for breakfast.|loaf|ከዱቄት ተዘጋጅቶ የሚጋገር ምግብ።|ለቁርስ ዳቦ እበላለሁ።|ቂጣ,ሎፍ|||
+W|Market|Water|ውሃ|አኹ|n|A clear liquid that people and animals drink.|Please drink more water.|ሰዎችና እንስሳት የሚጠጡት ንጹህ ፈሳሽ።|እባክዎ ብዙ ውሃ ይጠጡ።||||
+W|Market|Onion|ሽንኩርት|ጉባሪ|n|A round vegetable with a strong smell and taste.|Add one onion to the sauce.|bulb|ጠንካራ ሽታና ጣዕም ያለው ክብ አትክልት።|ወጡ ላይ አንድ ሽንኩርት ጨምር።|ቀይ ሽንኩርት|||
+W|Market|Tomato|ቲማቲም|ቲማቲም|n|A soft red fruit that is eaten as a vegetable.|The tomato is fresh and ripe.|ለስላሳ ቀይ አትክልት/ፍሬ።|ቲማቲሙ ትኩስና የበሰለ ነው።||||
+W|Market|Salt|ጨው|አሻቡ|n|A white mineral used to flavour food.|Add a little salt to the soup.|ምግብን ለማጣፈጥ የሚያገለግል ነጭ ማዕድን።|ሾርባው ላይ ትንሽ ጨው ጨምር።||||
+W|Market|Egg|እንቁላል|እንቁላል|n|An oval object laid by a hen, used as food.|I ate a boiled egg.|ዶሮ የምትጥለው ለምግብነት የሚውል ነጭ ሞላላ ነገር።|የተቀቀለ እንቁላል በላሁ።||||
+W|Market|Milk|ወተት|ኾሺ|n|A white liquid produced by cows and other animals.|The baby drinks milk.|ከላሞችና ከሌሎች እንስሳት የሚገኝ ነጭ ፈሳሽ።|ሕፃኑ ወተት ይጠጣል።||||
+W|Health|Doctor|ሐኪም|አኪም|n|A person trained to treat sick people.|The doctor checked my temperature.|physician|የታመሙ ሰዎችን ለማከም የሰለጠነ ባለሙያ።|ሐኪሙ የሰውነቴን ሙቀት ለካ።|ዶክተር,ባለሙያ|||
+W|Health|Hospital|ሆስፒታል|ሆስፒታል|n|A place where sick people are treated.|He was taken to the hospital.|clinic|የታመሙ ሰዎች የሚታከሙበት ተቋም።|ወደ ሆስፒታል ተወሰደ።|ክሊኒክ,የጤና ጣቢያ|||
+W|Health|Medicine|መድሃኒት|እጁ|n|A substance used to treat an illness.|Take this medicine twice a day.|drug,tablet|በሽታን ለማከም የሚያገለግል ንጥረ ነገር።|ይህን መድሃኒት በቀን ሁለት ጊዜ ውሰድ።|ኪኒን,ፈውስ|||
+W|Health|Pain|ህመም|እጁ|n|An unpleasant feeling in the body.|I feel pain in my leg.|ache,hurt|በሰውነት ውስጥ የሚሰማ ደስ የማይል ስሜት።|እግሬ ላይ ህመም ይሰማኛል።|ስቃይ,ቁርጠት|||
+W|Health|Fever|ትኩሳት|ትኩሳቲ|n|A high body temperature caused by illness.|The child has a fever.|temperature|በህመም ምክንያት የሚከሰት ከፍተኛ የሰውነት ሙቀት።|ልጁ ትኩሳት አለበት።|ሙቀት|||
+W|Health|Head|ራስ|ጋሪ|n|The upper part of the body that contains the brain.|My head hurts.|አንጎልን የያዘ የላይኛው የሰውነት ክፍል።|ራሴን ያመኛል።||||
+W|Health|Stomach|ሆድ|ጉዝግ|n|The organ where food is digested.|My stomach is empty.|belly|ምግብ የሚፈጭበት የሰውነት ክፍል።|ሆዴ ባዶ ነው።|ከርስ|||
+W|Health|Blood|ደም|ብሪ|n|The red liquid that flows through the body.|The nurse took a blood sample.|በሰውነት ውስጥ የሚዘዋወር ቀይ ፈሳሽ።|ነርሷ የደም ናሙና ወሰደች።||||
+W|Health|Nurse|ነርስ|አኪም|n|A person who cares for sick people.|The nurse gave me an injection.|caregiver|የታመሙ ሰዎችን የሚንከባከብ የጤና ባለሙያ።|ነርሷ መርፌ ወጋችኝ።|አስታማሚ|||
+W|Health|Cough|ሳል|ውራ|n|A sudden noisy release of air from the throat.|I have a bad cough.|ከጉሮሮ በድንገት በድምፅ የሚወጣ አየር።|ከባድ ሳል ይዞኛል።||||
+P||How are you?|እንዴት ነዎት?|ዋትጘጛይ|phrase|A question asking about someone's health or mood.|Hello, how are you?|የሰውን ጤና ወይም ሁኔታ ለመጠየቅ የሚቀርብ ጥያቄ።|ሰላም፣ እንዴት ነዎት?||||
+P||What is your name?|ስምዎ ማን ነው?|አይ ስሚ|phrase|A question used to ask for someone's name.|Hello, what is your name?|የሰውን ስም ለመጠየቅ የሚያገለግል ሐረግ።|ሰላም፣ ስምዎ ማን ነው?||||
+P||I do not understand.|አልገባኝም።|ቶያላ|phrase|Said when you cannot follow what someone says.|Sorry, I do not understand.|አንድ ሰው የተናገረውን መረዳት ሳይችሉ ሲቀሩ የሚባል።|ይቅርታ፣ አልገባኝም።||||
+P||Please speak slowly.|እባክዎ ቀስ ብለው ይናገሩ።|አዴራን ልቡ ኒካማ ዲብሳን|phrase|A polite request to talk more slowly.|Please speak slowly, I am learning.|ሰው ቀስ ብሎ እንዲናገር በትህትና መጠየቅ።|እባክዎ ቀስ ብለው ይናገሩ፣ እየተማርኩ ነው።||||
+P||Where is the toilet?|መጸዳጃ ቤቱ የት ነው?|ፃንኩፂ ጝና ዋዳይ|phrase|A question asking where the toilet is.|Excuse me, where is the toilet?|መጸዳጃ ቤት የት እንዳለ ለመጠየቅ።|ይቅርታ፣ መጸዳጃ ቤቱ የት ነው?||||
+P||How much is this?|ይህ ስንት ነው?|እን ውኻይ|phrase|A question asking the price of something.|How much is this bag?|የአንድን ነገር ዋጋ ለመጠየቅ።|ይህ ቦርሳ ስንት ነው?||||
+P||I need help.|እርዳታ ያስፈልገኛል።|እርዳቲ ፋይፄ|phrase|Said when you need someone to help you.|I need help with my homework.|የሰው እርዳታ ሲያስፈልግዎ የሚባል።|ለቤት ስራዬ እርዳታ ያስፈልገኛል።||||
+P||I am hungry.|ርቦኛል።|ምርክሳ|phrase|Said when you want to eat.|I am hungry, let us eat.|ምግብ መብላት ሲፈልጉ የሚባል።|ርቦኛል፣ እንብላ።||||
+P||I am thirsty.|ጠምቶኛል።|ፃንቑንሳ|phrase|Said when you want to drink.|I am thirsty, I need water.|ውሃ ወይም መጠጥ ሲፈልጉ የሚባል።|ጠምቶኛል፣ ውሃ እፈልጋለሁ።||||
+P||See you tomorrow.|ነገ እንገናኛለን።|ቻ ታምትኘጝናኻኽ|phrase|Said when you will meet again the next day.|Goodbye, see you tomorrow.|በሚቀጥለው ቀን እንደምንገናኝ ለመግለጽ።|ደህና ሁኑ፣ ነገ እንገናኛለን።||||
+P||Excuse me.|ይቅርታ እባክዎ።|ይቅርቴ አዴር|phrase|A polite way to get someone's attention.|Excuse me, can you help me?|የሰውን ትኩረት በትህትና ለመሳብ የሚባል።|ይቅርታ እባክዎ፣ ሊረዱኝ ይችላሉ?||||
+V||Go|መሄድ|ካስጝ|v|To move from one place to another.|I go to school every day.|move,travel|ከአንድ ቦታ ወደ ሌላ ቦታ መንቀሳቀስ።|በየቀኑ ወደ ትምህርት ቤት እሄዳለሁ።|መጓዝ,መንቀሳቀስ|||
+V||Come|መምጣት|ይንትጝ|v|To move towards the speaker.|Please come here.|arrive,approach|ወደ ተናጋሪው አቅጣጫ መንቀሳቀስ።|እባክዎ ወደዚህ ይምጡ።|መድረስ,መቅረብ|||
+V||Eat|መብላት|ኹጝ|v|To put food in the mouth and swallow it.|We eat lunch at noon.|consume|ምግብን ወደ አፍ አስገብቶ መዋጥ።|ቀትር ላይ ምሳ እንበላለን።|መመገብ|||
+V||Drink|መጠጣት|ዝቕጝ|v|To take liquid into the mouth and swallow it.|I drink tea in the morning.|sip|ፈሳሽ ነገርን ወደ አፍ አስገብቶ መዋጥ።|ጠዋት ላይ ሻይ እጠጣለሁ።|መጎንጨት|||
+V||Sleep|መተኛት|ኹሪጝ|v|To rest with the eyes closed.|The baby sleeps at night.|rest,nap|ዓይንን ጨፍኖ እረፍት ማድረግ።|ሕፃኑ ማታ ይተኛል።|ማረፍ,ማሸለብ|||
+V||Read|ማንበብ|ፂኒስጝ|v|To look at words and understand them.|She reads a book every night.|study|የተጻፉ ቃላትን አይቶ መረዳት።|በየማታው መጽሐፍ ታነባለች።|ማጥናት|||
+V||Write|መጻፍ|ፃፊጝ|v|To make letters or words on paper.|Write your name here.|note|በወረቀት ላይ ፊደላትን ወይም ቃላትን ማስፈር።|ስምዎን እዚህ ይጻፉ።|ማስፈር|||
+V||Speak|መናገር|ዲብስጝ|v|To say words aloud.|He speaks three languages.|talk,say|ቃላትን በድምፅ መግለጽ።|እርሱ ሶስት ቋንቋዎችን ይናገራል።|ማውራት,መግለጽ|||
+V||Listen|ማዳመጥ|ቹኒትጝ|v|To pay attention to a sound.|Listen to the teacher.|hear|ድምፅን በትኩረት መስማት።|መምህሩን አዳምጡ።|መስማት|||
+V||See|ማየት|ካንትጝ|v|To notice something with the eyes.|I can see the mountain.|look,watch|አንድን ነገር በዓይን መመልከት።|ተራራውን ማየት እችላለሁ።|መመልከት,ማስተዋል|||
+V||Buy|መግዛት|ጄውጝ|v|To get something by paying money.|I want to buy some bread.|purchase|ገንዘብ ከፍሎ አንድን ነገር ማግኘት።|ጥቂት ዳቦ መግዛት እፈልጋለሁ።|መሸመት|||
+V||Sell|መሸጥ|ወይጝ|v|To give something in exchange for money.|He sells fruit at the market.|trade|በገንዘብ ምትክ እቃ መስጠት።|በገበያው ውስጥ ፍራፍሬ ይሸጣል።|መነገድ|||
+V||Learn|መማር|ክንትጝ|v|To gain knowledge or a skill.|We learn new words every day.|study|እውቀትን ወይም ክህሎትን ማግኘት።|በየቀኑ አዳዲስ ቃላትን እንማራለን።|ማጥናት|||
+V||Give|መስጠት|እይጝ|v|To hand something to someone.|Please give me the book.|offer|አንድን ነገር ለሌላ ሰው ማቀበል።|እባክዎ መጽሐፉን ይስጡኝ።|ማበርከት|||
+V||Work|መስራት|እንፃኽስትጝ|v|To do a job or a task.|My father works on the farm.|labour|ተግባር ወይም ስራ ማከናወን።|አባቴ በእርሻ ላይ ይሰራል።|መድከም,ማከናወን|||
+
+W|Greetings|Hi|ሰላም ነው|ሰላማ|interj|An informal greeting.|Hi, how is it going?|hello|ኢ-መደበኛ የሆነ የሰላምታ ቃል።|ሰላም ነው፣ እንዴት ነህ?|ታዲያስ,ሰላም|||
+W|Greetings|Good afternoon|ደህና ዋሉ|ዴኬትካ እሺናማ|phrase|A greeting used after midday.|Good afternoon, everyone.|afternoon greeting|ከቀትር በኋላ የሚባል ሰላምታ።|ደህና ዋሉ፣ ሁላችሁም።|የከሰዓት ሰላምታ|||
+W|Greetings|Good evening|ደህና አመሹ|ዴክዳ ክምፃን|phrase|A greeting used in the evening.|Good evening, welcome home.|evening greeting|ምሽት ላይ የሚባል ሰላምታ።|ደህና አመሹ፣ እንኳን ወደ ቤት በሰላም መጡ።|የምሽት ሰላምታ|||
+W|Greetings|Nice to meet you|ስለተዋወቅን ደስ ብሎኛል|አቕትጝንኹስ ዴሳ|phrase|Said when you meet someone for the first time.|Nice to meet you, my name is Abebe.|pleased to meet you|ከአንድ ሰው ጋር ለመጀመሪያ ጊዜ ሲተዋወቁ የሚባል።|ስለተዋወቅን ደስ ብሎኛል፣ ስሜ አበበ ይባላል።|በማወቄ ደስተኛ ነኝ|||
+W|Greetings|Friend|ጓደኛ|አፄብ|n|A person you know well and like.|My friend lives near me.|buddy,companion|በደንብ የሚያውቁትና የሚወዱት ሰው።|ጓደኛዬ ከእኔ አጠገብ ይኖራል።|ባልንጀራ,ወዳጅ|||
+W|Greetings|Family|ቤተሰብ|ጝን አቕ|n|A group of people related to each other.|My family is very kind.|relatives|በዝምድና የተሳሰሩ ሰዎች ስብስብ።|ቤተሰቤ በጣም ደግ ነው።|ዘመድ አዝማድ|||
+W|Greetings|Mother|እናት|ቾ|n|A female parent.|My mother cooks every day.|mom|ሴት ወላጅ።|እናቴ በየቀኑ ምግብ ታበስላለች።|እማዬ|||
+W|Greetings|Father|አባት|ታብሊ|n|A male parent.|My father works hard.|dad|ወንድ ወላጅ።|አባቴ ጠንክሮ ይሰራል።|አባዬ|||
+W|Greetings|Brother|ወንድም|ሴን|n|A boy or man with the same parents as you.|My brother is older than me.|sibling|ከእርስዎ ጋር ተመሳሳይ ወላጆች ያሉት ወንድ።|ወንድሜ ከእኔ ይበልጣል።|እህት/ወንድም|||
+W|Greetings|Sister|እህት|ሴና|n|A girl or woman with the same parents as you.|My sister is a nurse.|sibling|ከእርስዎ ጋር ተመሳሳይ ወላጆች ያሏት ሴት።|እህቴ ነርስ ናት።|እህት/ወንድም|||
+W|Greetings|Child|ልጅ|ጄር|n|A young human being.|The child is playing outside.|kid|በዕድሜ ትንሽ የሆነ ሰው።|ልጁ ውጭ እየተጫወተ ነው።|ሕፃን|||
+W|Greetings|Man|ወንድ|ጝርጂ|n|An adult male person.|The man is walking home.|gentleman|አዋቂ ወንድ ሰው።|ሰውየው ወደ ቤት እየተራመደ ነው።|ሰውየው|||
+W|Greetings|Woman|ሴት|ኹና|n|An adult female person.|The woman is reading a book.|lady|አዋቂ ሴት።|ሴትየዋ መጽሐፍ እያነበበች ነው።|እመቤት|||
+W|Greetings|Name|ስም|ስም|n|The word by which a person is known.|What is your name?|title|አንድ ሰው ወይም ነገር የሚታወቅበት ቃል።|ስምዎ ማን ነው?|መጠሪያ|||
+W|Greetings|Today|ዛሬ|ናካ|adv|During this present day.|Today is a sunny day.|በዚህ አሁን ባለንበት ቀን።|ዛሬ ፀሐያማ ቀን ነው።||||
+W|Greetings|Tomorrow|ነገ|ቻ|adv|The day after today.|I will see you tomorrow.|ከዛሬ ቀጥሎ ያለው ቀን።|ነገ አይሃለሁ።||||
+W|Greetings|Yesterday|ትናንት|አይጛ|adv|The day before today.|Yesterday we visited my uncle.|ከዛሬ በፊት የነበረው ቀን።|ትናንት አጎቴን ጠየቅነው።||||
+W|Greetings|Morning|ጠዋት|ስግላ|n|The early part of the day.|I wake up early in the morning.|dawn|የቀኑ የመጀመሪያ ክፍል።|ጠዋት በማለዳ እነሳለሁ።|ማለዳ|||
+W|Greetings|Night|ሌሊት|ኻራ|n|The dark part of the day.|The stars shine at night.|evening|የቀኑ ጨለማ ክፍል።|ከዋክብት ሌሊት ያበራሉ።|ምሽት|||
+W|Greetings|Home|ቤት|ጝን|n|The place where you live.|I am going home now.|house|የሚኖሩበት ቦታ።|አሁን ወደ ቤት እየሄድኩ ነው።|መኖሪያ|||
+W|Greetings|Happy|ደስተኛ|ዴስቲኒ|adj|Feeling joy or pleasure.|She is happy today.|glad,joyful|ደስታ የሚሰማው።|እሷ ዛሬ ደስተኛ ናት።|ፍስሐ,ደስ ያለው|||
+W|Greetings|Sad|አዝኗል|አዜና|adj|Feeling unhappy.|He is sad because it is raining.|unhappy|ደስታ የሌለው ወይም ያዘነ።|ዝናብ ስለዘነበ አዝኗል።|ተከፍቷል|||
+W|Greetings|Good|ጥሩ|ሼጊ|adj|Of high quality or pleasant.|This is a good idea.|fine,nice|ከፍተኛ ጥራት ያለው ወይም ደስ የሚል።|ይህ ጥሩ ሀሳብ ነው።|መልካም,በጎ|||
+W|Greetings|Bad|መጥፎ|ድኪ|adj|Of poor quality or unpleasant.|The weather is bad today.|poor|ጥራቱ ዝቅተኛ ወይም የማያስደስት።|ዛሬ የአየር ሁኔታው መጥፎ ነው።|አስከፊ,ዝቅተኛ|||
+W|Greetings|Big|ትልቅ|ድንጉሊ|adj|Large in size.|They live in a big house.|large|በመጠን ሰፊ የሆነ።|በትልቅ ቤት ውስጥ ይኖራሉ።|ግዙፍ,ሰፊ|||
+W|Greetings|Small|ትንሽ|ፅሊ|adj|Little in size.|I have a small bag.|little|በመጠን አነስተኛ የሆነ።|ትንሽ ቦርሳ አለኝ።|አነስተኛ|||
+W|Greetings|Love|ፍቅር|ፍክር|n|A strong feeling of care for someone.|She shows love to her children.|affection|ለአንድ ሰው የሚኖር ጠንካራ የመውደድ ስሜት።|ለልጆቿ ፍቅር ታሳያለች።|ውዴታ|||
+W|Greetings|Peace|ሰላም|ሰላም|n|A state of calm without fighting.|We all want peace.|calm,harmony|ያለ ጦርነትና ግጭት ያለ እርጋታ።|ሁላችንም ሰላምን እንፈልጋለን።|እርጋታ,ስምምነት|||
+W|Greetings|Visitor|እንግዳ|ሊንጊዲ|n|A person who comes to see you.|We have a visitor today.|guest|ሊጠይቅዎት የሚመጣ ሰው።|ዛሬ እንግዳ አለን።|ተጋባዥ|||
+W|Greetings|Neighbour|ጎረቤት|ናቕት|n|A person who lives near you.|My neighbour is friendly.|ከእርስዎ አጠገብ የሚኖር ሰው።|ጎረቤቴ ተግባቢ ነው።||||
+W|Greetings|Birthday|ልደት|ልዴት|n|The day a person was born.|Today is my birthday.|አንድ ሰው የተወለደበት ቀን።|ዛሬ የልደት ቀኔ ነው።||||
+W|Greetings|Congratulations|እንኳን ደስ አለዎት|እንኮ ዴሱናስ|interj|Words used to praise someone for success.|Congratulations on your new job!|well done|ለስኬት የሚቀርብ የምስጋናና የደስታ ቃል።|ለአዲሱ ስራዎ እንኳን ደስ አለዎት!|በርቱ,መልካም|||
+W|Greetings|Take care|ይጠንቀቁ|ቴንኬክስታን|phrase|Said when someone is leaving.|Take care on your way home.|be careful|ሰው ሲሄድ ደህንነቱን በማሰብ የሚባል።|ወደ ቤት ሲሄዱ ይጠንቀቁ።|ጥንቃቄ ያድርጉ|||
+W|Greetings|Respect|ክብር|ክብር|n|A feeling of admiring and honouring someone.|We show respect to our elders.|honour,esteem|ለአንድ ሰው የሚሰጥ የማክበር ስሜት።|ለሽማግሌዎች ክብር እንሰጣለን።|ሞገስ,አክብሮት|||
+W|Greetings|Elder|ሽማግሌ|ሹማጊሊ|n|An older person who is respected.|We listen to the elder.|senior|በዕድሜ የገፋና የተከበረ ሰው።|ሽማግሌውን እናዳምጣለን።|አረጋዊ,ታላቅ|||
+W|School|Desk|ጠረጴዛ|ቲሪፒዚ|n|A table used for reading or writing.|The books are on my desk.|table|ለንባብና ለጽሑፍ የሚያገለግል ጠረጴዛ።|መጽሐፎቹ በጠረጴዛዬ ላይ ናቸው።|ማስተማሪያ ጠረጴዛ|||
+W|School|Chair|ወንበር|ወምቤር|n|A seat for one person.|Please sit on the chair.|seat|ለአንድ ሰው መቀመጫ የሚሆን እቃ።|እባክዎ ወንበሩ ላይ ይቀመጡ።|መቀመጫ|||
+W|School|Board|ጥቁር ሰሌዳ|ፃርኪ ሳንክ|n|A flat surface the teacher writes on.|The teacher writes on the board.|blackboard|መምህር የሚጽፍበት ጠፍጣፋ ሰሌዳ።|መምህሩ ሰሌዳው ላይ ይጽፋል።|ሰሌዳ|||
+W|School|Bag|ቦርሳ|ቦርሳ|n|A container for carrying books and things.|My bag is heavy.|satchel|መጽሐፍትንና እቃዎችን መያዣ።|ቦርሳዬ ከባድ ነው።|ጆንያ,መያዣ|||
+W|School|Paper|ወረቀት|ወሬኬት|n|A thin sheet used for writing.|Please give me a sheet of paper.|sheet|ለመጻፍ የሚያገለግል ስስ ሉክ።|እባክዎ አንድ ወረቀት ይስጡኝ።|ሉክ|||
+W|School|Eraser|ላጲስ|ላፒስ|n|A small tool used to remove pencil marks.|I need an eraser.|rubber|የእርሳስ ጽሑፍን ለማጥፋት የሚያገለግል ትንሽ እቃ።|ላጲስ እፈልጋለሁ።|ማጥፊያ|||
+W|School|Homework|የቤት ስራ|ጝን እንፅኻ|n|School work done at home.|I finish my homework after dinner.|assignment|በቤት ውስጥ የሚሰራ የትምህርት ቤት ስራ።|የቤት ስራዬን ከእራት በኋላ እጨርሳለሁ።|ተግባር|||
+W|School|Question|ጥያቄ|ካሲ|n|A sentence that asks for an answer.|I have a question.|query|መልስ የሚፈልግ ዓረፍተ ነገር።|ጥያቄ አለኝ።|መጠይቅ|||
+W|School|Answer|መልስ|ዙርሚ|n|A reply to a question.|Your answer is correct.|reply|ለጥያቄ የሚሰጥ ምላሽ።|መልስዎ ትክክል ነው።|ምላሽ|||
+W|School|Number|ቁጥር|ቼፍ|n|A word or symbol used for counting.|Write the number on the paper.|digit|ለመቁጠር የሚያገለግል ምልክት ወይም ቃል።|ቁጥሩን ወረቀቱ ላይ ጻፍ።|አሃዝ|||
+W|School|Letter|ፊደል|ፊደል|n|A written symbol used in a language.|A is the first letter.|character|በቋንቋ ውስጥ የሚያገለግል የጽሑፍ ምልክት።|ሀ የመጀመሪያው ፊደል ነው።|ምልክት|||
+W|School|Word|ቃል|ካል|n|A unit of language with a meaning.|Learn five new words today.|term|ትርጉም ያለው የቋንቋ አሃድ።|ዛሬ አምስት አዳዲስ ቃላትን ተማር።|ቃለ ጽሑፍ|||
+W|School|Sentence|ዓረፍተ ነገር|ዴብቴርት|n|A group of words that makes complete sense.|Write a sentence in your notebook.|ሙሉ ሀሳብ የሚሰጥ የቃላት ስብስብ።|በደብተርህ ውስጥ አንድ ዓረፍተ ነገር ጻፍ።||||
+W|School|Language|ቋንቋ|ኮንኪ|n|A system of words used by people to speak.|Amharic is a beautiful language.|tongue|ሰዎች ለመግባባት የሚጠቀሙበት የቃላት ስርዓት።|አማርኛ ውብ ቋንቋ ነው።|ልሳን|||
+W|School|Story|ታሪክ|ታሪክ|n|An account of imaginary or real events.|The teacher told us a story.|tale|የእውነት ወይም የምናብ ድርጊት ትረካ።|መምህሩ ታሪክ ነገሩን።|ተረት,ትረካ|||
+W|School|Library|ቤተ መጻሕፍት|መፃፍ ጝኔ|n|A place where books are kept for reading.|I borrow books from the library.|መጽሐፍት ለንባብ የሚቀመጡበት ቦታ።|ከቤተ መጻሕፍት መጽሐፍ እዋሳለሁ።||||
+W|School|University|ዩኒቨርሲቲ|ይንበርስቲ|n|A place of higher education.|My sister studies at a university.|college|የከፍተኛ ትምህርት ተቋም።|እህቴ በዩኒቨርሲቲ ትማራለች።|ኮሌጅ|||
+W|School|Grade|ክፍል ደረጃ|ክንቲ ቤና|n|A level of school study.|He is in grade six.|level|የትምህርት ቤት የክፍል ደረጃ።|እርሱ ስድስተኛ ክፍል ነው።|ደረጃ|||
+W|School|Mathematics|ሂሳብ|ይሳብ|n|The study of numbers and shapes.|I like mathematics.|maths|የቁጥሮችና የቅርጾች ጥናት።|ሂሳብን እወዳለሁ።|ስሌት|||
+W|School|Science|ሳይንስ|ሳይንስ|n|The study of the natural world.|Science explains how plants grow.|የተፈጥሮ ዓለም ጥናት።|ሳይንስ ተክሎች እንዴት እንደሚያድጉ ያብራራል።||||
+W|School|History|ታሪክ ትምህርት|ታሪኩ ክንቲ|n|The study of past events.|We study history on Tuesday.|ያለፉ ድርጊቶች ጥናት።|ማክሰኞ ዕለት ታሪክ እንማራለን።||||
+W|School|Geography|ጂኦግራፊ|እምልታቕ|n|The study of the earth and its places.|Geography teaches us about countries.|የምድርና የቦታዎች ጥናት።|ጂኦግራፊ ስለ አገራት ያስተምረናል።||||
+W|School|Map|ካርታ|ካርቲ|n|A drawing that shows places.|Find Ethiopia on the map.|chart|ቦታዎችን የሚያሳይ ስዕል።|ካርታው ላይ ኢትዮጵያን ፈልግ።|ቻርት|||
+W|School|Mistake|ስህተት|ኬርት|n|Something that is not correct.|I made a mistake in the test.|error|ትክክል ያልሆነ ነገር።|በፈተናው ላይ ስህተት ሰራሁ።|ግድፈት|||
+W|School|Practice|ልምምድ|ዴስጚ|n|Repeating something to improve.|Practice makes perfect.|exercise|ለመሻሻል አንድን ነገር ደጋግሞ መስራት።|ልምምድ ወደ ብቃት ያደርሳል።|መልመጃ|||
+W|School|Result|ውጤት|ወይሚ|n|The mark or outcome of a test.|The result is on the wall.|score|የፈተና ነጥብ ወይም ውጤት።|ውጤቱ ግድግዳው ላይ ተለጥፏል።|ነጥብ|||
+W|School|Certificate|ሰርተፍኬት|ሰርትፍኬት|n|An official paper that shows you passed.|She received a certificate.|diploma|ማለፍን የሚያሳይ ኦፊሴላዊ ወረቀት።|ሰርተፍኬት ተቀበለች።|ዲፕሎማ,ምስክር ወረቀት|||
+W|School|Principal|ርዕሰ መምህር|ክንትፃንቲ|n|The head of a school.|The principal spoke to the students.|headmaster|የትምህርት ቤት ዋና ኃላፊ።|ርዕሰ መምህሩ ለተማሪዎቹ ተናገሩ።|ዳይሬክተር|||
+W|School|Uniform|ዩኒፎርም|ዩኒፎርም|n|Special clothes worn at school.|We wear a uniform every day.|በትምህርት ቤት የሚለበስ ልዩ ልብስ።|በየቀኑ ዩኒፎርም እንለብሳለን።||||
+W|School|Break|እረፍት|እሬፍት|n|A short time to rest between lessons.|We play during the break.|rest,recess|በትምህርቶች መካከል የሚሰጥ አጭር የእረፍት ጊዜ።|በእረፍት ሰዓት እንጫወታለን።|ዕረፍት|||
+W|School|Study|ማጥናት|ፂኒስጝ|v|To learn about a subject.|I study at night.|learn|ስለ አንድ ትምህርት መማር።|ማታ ላይ አጠናለሁ።|መማር|||
+W|School|Teach|ማስተማር|ክንትፅጝ|v|To help others to learn.|She teaches mathematics.|instruct|ሌሎች እንዲማሩ መርዳት።|ሂሳብ ታስተምራለች።|ማሰልጠን|||
+W|School|Ask|መጠየቅ|ካሲጝ|v|To say something to get an answer.|Ask the teacher a question.|enquire|መልስ ለማግኘት መጠየቅ።|መምህሩን ጥያቄ ጠይቅ።|መመርመር|||
+W|School|Count|መቁጠር|ቼፍጝ|v|To say numbers in order.|Count from one to ten.|number|ቁጥሮችን በቅደም ተከተል መጥራት።|ከአንድ እስከ አስር ቁጠር።|መደመር|||
+W|School|Examination hall|የፈተና አዳራሽ|ፍታኒው አደራሺ|n|A large room where exams are taken.|The examination hall is quiet.|exam room|ፈተና የሚወሰድበት ሰፊ አዳራሽ።|የፈተና አዳራሹ ጸጥ ያለ ነው።|የፈተና ክፍል|||
+W|Market|Rice|ሩዝ|ሩዝ|n|Small white grains cooked as food.|We eat rice for lunch.|grain|ተቀቅሎ የሚበላ ትንሽ ነጭ እህል።|ለምሳ ሩዝ እንበላለን።|እህል|||
+W|Market|Meat|ስጋ|እሺ|n|The flesh of an animal used as food.|He buys meat at the market.|beef|ለምግብነት የሚውል የእንስሳት ስጋ።|ከገበያ ስጋ ይገዛል።|የበሬ ስጋ|||
+W|Market|Fish|ዓሣ|አሳ|n|An animal that lives in water.|We cooked fish for dinner.|በውሃ ውስጥ የሚኖር እንስሳ።|ለእራት ዓሣ አበሰልን።||||
+W|Market|Fruit|ፍራፍሬ|ኩፓኪፒ|n|A sweet food that grows on trees or plants.|I eat fruit every day.|produce|በዛፎች ወይም በተክሎች ላይ የሚበቅል ጣፋጭ ምግብ።|በየቀኑ ፍራፍሬ እበላለሁ።|ምርት|||
+W|Market|Banana|ሙዝ|ሙዝ|n|A long yellow fruit.|The banana is sweet.|ረጅም ቢጫ ፍራፍሬ።|ሙዙ ጣፋጭ ነው።||||
+W|Market|Orange|ብርቱካን|ብርቱካን|n|A round fruit with orange skin.|I drink orange juice.|citrus|ብርቱካናማ ቆዳ ያለው ክብ ፍራፍሬ።|የብርቱካን ጭማቂ እጠጣለሁ።|ኮምጣጤ ፍሬ|||
+W|Market|Apple|ፖም|አፕል|n|A round fruit that is red or green.|She ate an apple.|ቀይ ወይም አረንጓዴ የሆነ ክብ ፍራፍሬ።|አንድ ፖም በላች።||||
+W|Market|Potato|ድንች|ዱኒዚ|n|A round root vegetable.|Boil the potato for twenty minutes.|spud|ክብ የሆነ የስር አትክልት።|ድንቹን ለሃያ ደቂቃ ቀቅለው።||||
+W|Market|Cabbage|ጎመን|አምሊ|n|A large round green vegetable.|She cooked cabbage with potatoes.|ትልቅ ክብ አረንጓዴ አትክልት።|ጎመኑን ከድንች ጋር አበሰለች።||||
+W|Market|Carrot|ካሮት|ካሮት|n|An orange root vegetable.|The rabbit eats a carrot.|ብርቱካናማ የስር አትክልት።|ጥንቸሉ ካሮት ይበላል።||||
+W|Market|Coffee|ቡና|ቡን|n|A hot drink made from roasted beans.|We drink coffee in the morning.|brew|ከተቆላ የቡና ፍሬ የሚዘጋጅ ትኩስ መጠጥ።|ጠዋት ላይ ቡና እንጠጣለን።|መጠጥ|||
+W|Market|Tea|ሻይ|ሻይ|n|A hot drink made from leaves.|I like tea with sugar.|ከቅጠል የሚዘጋጅ ትኩስ መጠጥ።|ሻይ ከስኳር ጋር እወዳለሁ።||||
+W|Market|Sugar|ስኳር|ሽኮር|n|A sweet substance used in food and drink.|Add sugar to the tea.|sweetener|ምግብንና መጠጥን ለማጣፈጥ የሚያገለግል ጣፋጭ ነገር።|ሻዩ ላይ ስኳር ጨምር።|ማጣፈጫ|||
+W|Market|Oil|ዘይት|ዘይት|n|A liquid used for cooking.|Heat the oil in a pan.|ለምግብ ማብሰያ የሚያገለግል ፈሳሽ።|ዘይቱን መጥበሻው ላይ አሙቀው።||||
+W|Market|Butter|ቅቤ|ስኒ|n|A yellow fat made from milk.|Spread butter on the bread.|ከወተት የሚወጣ ቢጫ ቅባት።|ዳቦው ላይ ቅቤ ቀባበት።||||
+W|Market|Honey|ማር|ጛርጊ|n|A sweet food made by bees.|Honey is sweet and healthy.|ንቦች የሚሰሩት ጣፋጭ ምግብ።|ማር ጣፋጭና ጤናማ ነው።||||
+W|Market|Cheese|አይብ|ካምፒ|n|A food made from milk.|I put cheese on the bread.|ከወተት የሚሰራ ምግብ።|ዳቦው ላይ አይብ አደረግኩ።||||
+W|Market|Flour|ዱቄት|እቲኒ|n|A powder made from grain used for baking.|We need flour to make bread.|ለመጋገር የሚያገለግል ከእህል የተፈጨ ዱቄት።|ዳቦ ለመስራት ዱቄት እንፈልጋለን።||||
+W|Market|Shop|ሱቅ|ሱክ|n|A small place where goods are sold.|The shop opens at eight.|store|እቃዎች የሚሸጡበት ትንሽ ቦታ።|ሱቁ በሁለት ሰዓት ይከፈታል።|መደብር|||
+W|Market|Customer|ደንበኛ|ዲንቢኒ|n|A person who buys goods.|The customer paid in cash.|buyer|እቃዎችን የሚገዛ ሰው።|ደንበኛው በጥሬ ገንዘብ ከፈለ።|ገዢ|||
+W|Market|Seller|ሻጭ|ወያንቲ|n|A person who sells goods.|The seller has fresh fruit.|vendor|እቃዎችን የሚሸጥ ሰው።|ሻጩ ትኩስ ፍራፍሬ አለው።|ነጋዴ|||
+W|Market|Basket|ቅርጫት|ችኻሊ|n|A container for carrying goods.|She carried a basket to the market.|እቃዎችን መያዣ።|ቅርጫት ይዛ ወደ ገበያ ሄደች።||||
+W|Market|Clothes|ልብስ|ቼርክ|n|Things people wear on their body.|I bought new clothes.|garments|ሰዎች በሰውነታቸው ላይ የሚለብሱት ነገር።|አዲስ ልብስ ገዛሁ።|አልባሳት|||
+W|Market|Shoes|ጫማ|ቻም|n|Things worn on the feet.|My shoes are new.|footwear|እግር ላይ የሚለበስ ነገር።|ጫማዬ አዲስ ነው።|መጫሚያ|||
+W|Market|Shirt|ሸሚዝ|ሰሚጅ|n|Clothing for the upper body.|He wears a white shirt.|ለላይኛው የሰውነት ክፍል የሚለበስ ልብስ።|ነጭ ሸሚዝ ለብሷል።||||
+W|Market|Dress|ቀሚስ|ሽብሽብ(ክቢስ)|n|A piece of clothing for women and girls.|She wore a beautiful dress.|gown|ለሴቶች የሚሆን ልብስ።|ቆንጆ ቀሚስ ለብሳ ነበር።|ልብስ|||
+W|Market|Discount|ቅናሽ|ንክትኒ|n|A lower price than usual.|The shop gave me a discount.|reduction|ከተለመደው ያነሰ ዋጋ።|ሱቁ ቅናሽ አደረገልኝ።|መቀነስ|||
+W|Market|Kilogram|ኪሎ|ኪሉ|n|A unit used to measure weight.|I bought one kilogram of rice.|kilo|ክብደትን ለመለካት የሚያገለግል መለኪያ።|አንድ ኪሎ ሩዝ ገዛሁ።|ኪሎግራም|||
+W|Market|Litre|ሊትር|ሊትር|n|A unit used to measure liquid.|Buy a litre of milk.|ፈሳሽን ለመለካት የሚያገለግል መለኪያ።|አንድ ሊትር ወተት ግዛ።||||
+W|Market|Fresh|ትኩስ|እንኩዊኒ|adj|Newly made or picked.|The vegetables are fresh.|new|አዲስ የተሰራ ወይም የተለቀመ።|አትክልቶቹ ትኩስ ናቸው።|አዲስ|||
+W|Market|Ripe|የበሰለ|እንጁኽ|adj|Ready to eat, of fruit.|The mango is ripe.|mature|ለመብላት የደረሰ ፍሬ።|ማንጎው የበሰለ ነው።|የደረሰ|||
+W|Market|Heavy|ከባድ|ይዝኩዊ|adj|Having great weight.|The bag is heavy.|weighty|ትልቅ ክብደት ያለው።|ቦርሳው ከባድ ነው።|ክብደት ያለው|||
+W|Market|Pay|መክፈል|ኬይጝ|v|To give money for something.|I pay with cash.|spend|ለአንድ ነገር ገንዘብ መስጠት።|በጥሬ ገንዘብ እከፍላለሁ።|ማውጣት|||
+W|Market|Bargain|መከራከር|ካራካርጚ|v|To argue about a price.|She bargains for a better price.|negotiate|ስለ ዋጋ መደራደር።|ለተሻለ ዋጋ ትከራከራለች።|መደራደር|||
+W|Market|Carry|መሸከም|ቡጝ|v|To hold and move something.|He carries the basket.|bear|አንድን ነገር ይዞ መንቀሳቀስ።|ቅርጫቱን ተሸክሟል።|መያዝ|||
+W|Health|Body|አካል|አካል|n|The whole physical structure of a person.|Exercise is good for the body.|የሰው ሙሉ አካላዊ መዋቅር።|የአካል እንቅስቃሴ ለአካል ጥሩ ነው።||||
+W|Health|Eye|ዓይን|እል|n|The organ used for seeing.|My eye is red.|ለማየት የሚያገለግል የሰውነት ክፍል።|ዓይኔ ቀይ ሆኗል።||||
+W|Health|Ear|ጆሮ|እንኮኺ|n|The organ used for hearing.|My ear hurts.|ለመስማት የሚያገለግል የሰውነት ክፍል።|ጆሮዬን ያመኛል።||||
+W|Health|Nose|አፍንጫ|እሳን|n|The part of the face used for smelling.|He has a cold in his nose.|ለማሽተት የሚያገለግል የፊት ክፍል።|አፍንጫውን ጉንፋን ይዞታል።||||
+W|Health|Mouth|አፍ|ኽምቢ|n|The opening in the face used for eating.|Open your mouth.|ለመብላት የሚያገለግል የፊት ክፍተት።|አፍህን ክፈት።||||
+W|Health|Tooth|ጥርስ|እርኩዊ|n|A hard white part in the mouth.|I have a pain in my tooth.|teeth|በአፍ ውስጥ የሚገኝ ጠንካራ ነጭ ክፍል።|ጥርሴን ያመኛል።|ጥርሶች|||
+W|Health|Hand|እጅ|ታፍ|n|The part at the end of the arm.|Wash your hands.|palm|በክንድ ጫፍ ላይ የሚገኝ የሰውነት ክፍል።|እጅህን ታጠብ።|መዳፍ|||
+W|Health|Leg|እግር|ልኩ|n|The part of the body used for walking.|My leg is tired.|limb|ለመራመድ የሚያገለግል የሰውነት ክፍል።|እግሬ ደክሟል።|አካል ክፍል|||
+W|Health|Back|ጀርባ|ክሳር|n|The rear part of the body.|My back hurts.|spine|የሰውነት የኋላ ክፍል።|ጀርባዬን ያመኛል።|አከርካሪ|||
+W|Health|Heart|ልብ|ሼው|n|The organ that pumps blood.|The heart beats all day.|ደም የሚረጭ የሰውነት ክፍል።|ልብ ቀኑን ሙሉ ይመታል።||||
+W|Health|Skin|ቆዳ|አይ|n|The outer covering of the body.|Her skin is dry.|የሰውነት የውጭ መሸፈኛ።|ቆዳዋ ደረቅ ነው።||||
+W|Health|Bone|አጥንት|ጛፅ|n|A hard part of the body's frame.|He broke a bone in his arm.|የሰውነት አጽም ጠንካራ ክፍል።|የእጁ አጥንት ተሰበረ።||||
+W|Health|Illness|በሽታ|ቑንዚ|n|A condition of being unwell.|He has a serious illness.|sickness,disease|ጤናማ አለመሆን።|ከባድ በሽታ አለበት።|ህመም,ደዌ|||
+W|Health|Cold|ጉንፋን|ጎኒ|n|A common illness with a runny nose.|I caught a cold.|flu|የአፍንጫ መዝረክረክ የሚያስከትል የተለመደ ህመም።|ጉንፋን ይዞኛል።|ኢንፍሉዌንዛ|||
+W|Health|Headache|ራስ ምታት|ጛሪ ቑንዛ|n|A pain in the head.|I have a headache.|የራስ ህመም።|ራስ ምታት አለብኝ።||||
+W|Health|Clinic|ክሊኒክ|ክሊኒክ|n|A place for medical treatment.|The clinic opens at eight.|health centre|የህክምና አገልግሎት የሚሰጥበት ቦታ።|ክሊኒኩ በሁለት ሰዓት ይከፈታል።|የጤና ጣቢያ|||
+W|Health|Pharmacy|መድሃኒት ቤት|እጁ ጝና|n|A shop that sells medicine.|Buy the medicine at the pharmacy.|chemist|መድሃኒት የሚሸጥበት ሱቅ።|መድሃኒቱን ከመድሃኒት ቤት ግዛ።|ፋርማሲ|||
+W|Health|Patient|ታካሚ|አኬምስታንቲ|n|A person receiving medical care.|The patient is waiting.|የህክምና እንክብካቤ የሚያገኝ ሰው።|ታካሚው እየጠበቀ ነው።||||
+W|Health|Injection|መርፌ|ሜርፊ|n|Medicine put into the body with a needle.|The nurse gave him an injection.|shot|በመርፌ ወደ ሰውነት የሚገባ መድሃኒት።|ነርሷ መርፌ ወጋችው።|ክትባት|||
+W|Health|Vaccine|ክትባት|ክንትባቲ|n|A medicine that protects against disease.|Children receive a vaccine.|ከበሽታ የሚከላከል መድሃኒት።|ሕፃናት ክትባት ይወስዳሉ።||||
+W|Health|Bandage|ማሰሪያ|ሜሳሪ|n|A cloth used to cover a wound.|Put a bandage on the cut.|dressing|ቁስልን ለመሸፈን የሚያገለግል ጨርቅ።|ቁስሉ ላይ ማሰሪያ አድርግበት።|መጠቅለያ|||
+W|Health|Wound|ቁስል|ላኼን|n|An injury to the body.|Clean the wound.|injury,cut|በሰውነት ላይ የሚደርስ ጉዳት።|ቁስሉን አጽዳው።|ጉዳት,መቆረጥ|||
+W|Health|Health|ጤና|ቲን|n|The condition of being well.|Good food is good for your health.|wellbeing|ደህና የመሆን ሁኔታ።|ጥሩ ምግብ ለጤናዎ ጠቃሚ ነው።|ደህንነት|||
+W|Health|Exercise|የአካል እንቅስቃሴ|አካሉ ልቕልቕቲ|n|Physical activity to stay strong.|I do exercise every morning.|workout|ጠንካራ ሆኖ ለመቆየት የሚደረግ እንቅስቃሴ።|በየጠዋቱ የአካል እንቅስቃሴ አደርጋለሁ።|ልምምድ|||
+W|Health|Clean|ንጹህ|ፅንኩት|adj|Free from dirt.|Keep your hands clean.|tidy|ከቆሻሻ የጸዳ።|እጆችህን ንጹህ አድርግ።|ጽዱ|||
+W|Health|Dirty|ቆሻሻ|ፃሚ|adj|Not clean|The floor is dirty.|unclean|ንጹህ ያልሆነ።|ወለሉ ቆሻሻ ነው።|ያልጸዳ|||
+W|Health|Drug|መድሃኒት|እጁ|adj|to cure diseases.|abebe buy a drug.|Medicine|አበበ መድሃኒት ገዛ።|መድሃኒቱ ፈዋሽ ነዉ ።|መድሃኒት ያልሆነ|||
+W|Health|Sick|የታመመ|ቑንዳስትኹ|adj|Not well.|He is sick today.|ill,unwell|ጤናማ ያልሆነ።|እርሱ ዛሬ ታሟል።|ህመምተኛ|||
+W|Health|Healthy|ጤናማ|ቲን ዌና|adj|In good health.|She eats healthy food.|well,fit|በጥሩ ጤንነት ላይ ያለ።|ጤናማ ምግብ ትበላለች።|ደህና,ብቁ|||
+W|Health|Weak|ደካማ|ዳግዳጊ|adj|Without strength.|I feel weak.|frail|ጉልበት የሌለው።|ድካም ይሰማኛል።|አቅመ ደካማ|||
+W|Health|Strong|ጠንካራ|ይሴን|adj|Having great strength.|He is a strong man.|powerful|ታላቅ ጉልበት ያለው።|እርሱ ጠንካራ ሰው ነው።|ብርቱ|||
+W|Health|Tired|የደከመ|ዴሬትኹ|adj|Needing rest.|I am tired after work.|exhausted|እረፍት የሚፈልግ።|ከስራ በኋላ ደክሞኛል።|ዝለት|||
+W|Health|Wash|መታጠብ|ቑሲጝ|v|To clean with water.|Wash your hands with soap.|clean|በውሃ ማጽዳት።|እጆችህን በሳሙና ታጠብ።|ማጽዳት|||
+W|Health|Breathe|መተንፈስ|ፊኹጝ|v|To take air in and out.|Breathe slowly.|inhale|አየር ወደ ውስጥ ማስገባትና ማስወጣት።|ቀስ ብለህ ተንፍስ።|አየር መሳብ|||
+W|Health|Rest|ማረፍ|ፋሪጝ|v|To stop working to recover.|You must rest today.|relax|ለማገገም ስራ ማቆም።|ዛሬ ማረፍ አለብህ።|ዘና ማለት|||
+W|Health|Heal|መዳን|ኬሽጝ|v|To become well again.|The wound will heal soon.|recover|እንደገና ጤናማ መሆን።|ቁስሉ በቅርቡ ይድናል።|ማገገም|||
