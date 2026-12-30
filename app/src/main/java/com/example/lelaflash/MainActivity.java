@@ -674,6 +674,7 @@ public class MainActivity extends BaseActivity {
 
     private void enableDailyReminder() {
         ReminderReceiver.setEnabled(this, true);
+        ReminderReceiver.showEnabledNotification(this);
         Toast.makeText(this, R.string.reminder_on, Toast.LENGTH_LONG).show();
     }
 

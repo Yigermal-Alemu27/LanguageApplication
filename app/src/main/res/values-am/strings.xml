@@ -2,8 +2,6 @@
 <resources>
     <string name="app_name">ቃል መጽሐፍ</string>
     <string name="home_title">የእንግሊዝኛ፣ አማርኛ እና አዊንኛ ቃላትን ተማር</string>
-    <string name="learn_from">ቃሉን የማየው በ</string>
-    <string name="learn_to">መልሱን የምሰጠው በ</string>
     <string name="choose_different">እባክዎ ሁለት የተለያዩ ቋንቋዎችን ይምረጡ</string>
     <string name="btn_topics">ርዕሶችና ቃላት</string>
     <string name="btn_flash">ፍላሽ ካርዶች</string>
@@ -98,7 +96,7 @@
     <string name="not_added_yet">ገና አልተጨመረም</string>
     <string name="edit_awngi">አዊንኛ ጨምር ወይም አስተካክል</string>
     <string name="edit_awngi_title">የ%1$s አዊንኛ ቃል</string>
-    <string name="example_label">በእንግሊዝኛ ምሳሌ ዓረፍተ ነገር፦</string>
+    <string name="example_label">ምሳሌ ዓረፍተ ነገር፦</string>
     <string name="definition_label">ትርጓሜ</string>
     <string name="synonyms_label">ተመሳሳይ ቃላት</string>
     <string name="copy">ቅዳ</string>
@@ -140,7 +138,7 @@
     <string name="no_share_app">ጽሑፍ ለማጋራት የሚያገለግል መተግበሪያ በዚህ ስልክ ላይ አልተገኘም።</string>
     <string name="no_browser_app">ይህን አገናኝ ለመክፈት የሚያገለግል መተግበሪያ በዚህ ስልክ ላይ አልተገኘም።</string>
     <string name="menu_reminder">የዕለት ተዕለት የጥናት ማስታወሻ</string>
-    <string name="reminder_on">የዕለት ተዕለት ማስታወሻ በምሽት 1:00 ሰዓት ላይ በርቷል።</string>
+    <string name="reminder_on">የዕለት ተዕለት ማስታወሻ በ6:00 PM (12:00 ሰዓት) ላይ በርቷል።</string>
     <string name="reminder_off">የዕለት ተዕለት ማስታወሻ ጠፍቷል።</string>
     <string name="notif_rationale_title">የማሳወቂያ ፈቃድ</string>
     <string name="notif_rationale_msg">ቃል መጽሐፍ የዕለት ተዕለት የጥናት ማስታወሻ እንዲልክዎ የማሳወቂያ ፈቃድ ይፍቀዱ።</string>

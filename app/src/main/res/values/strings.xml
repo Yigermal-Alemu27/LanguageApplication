@@ -2,8 +2,6 @@
 <resources>
     <string name="app_name">WordBook</string>
     <string name="home_title">Learn English, Amharic and Awngi words</string>
-    <string name="learn_from">I see the word in</string>
-    <string name="learn_to">I answer in</string>
     <string name="choose_different">Please choose two different languages</string>
     <string name="btn_topics">Topics and words</string>
     <string name="btn_flash">Flashcards</string>
@@ -98,7 +96,7 @@
     <string name="not_added_yet">not added yet</string>
     <string name="edit_awngi">Add or edit Awngi</string>
     <string name="edit_awngi_title">Awngi word for %1$s</string>
-    <string name="example_label">Ex. Sentence in Eng:</string>
+    <string name="example_label">Example Sentence:</string>
     <string name="definition_label">Definition</string>
     <string name="synonyms_label">Synonyms</string>
     <string name="copy">Copy</string>
@@ -140,7 +138,7 @@
     <string name="no_share_app">No app is available on this device to share text.</string>
     <string name="no_browser_app">No app is available on this device to open this link.</string>
     <string name="menu_reminder">Daily study reminder</string>
-    <string name="reminder_on">Daily reminder enabled for 7:00 PM.</string>
+    <string name="reminder_on">Daily reminder enabled for 6:00 PM.</string>
     <string name="reminder_off">Daily reminder turned off.</string>
     <string name="notif_rationale_title">Notification permission</string>
     <string name="notif_rationale_msg">Allow notifications so WordBook can send your daily study reminder.</string>

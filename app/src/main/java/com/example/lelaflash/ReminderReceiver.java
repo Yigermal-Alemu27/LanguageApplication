@@ -12,33 +12,40 @@ import android.content.SharedPreferences;
 import android.content.pm.PackageManager;
 import android.os.Build;
 
+import androidx.core.app.AlarmManagerCompat;
 import androidx.core.app.NotificationCompat;
 import androidx.core.content.ContextCompat;
 
 import java.util.Calendar;
 
 /**
- * BroadcastReceiver for the daily study/streak reminder.
- * Triggered daily by AlarmManager and rescheduled automatically after device reboot.
+ * BroadcastReceiver for the daily study/streak reminder at 6:00 PM.
+ * Triggered daily by AlarmManager and rescheduled automatically after device reboot or app update.
  */
 public class ReminderReceiver extends BroadcastReceiver {
     public static final String ACTION_REMINDER = "com.example.lelaflash.ACTION_DAILY_REMINDER";
     private static final String CHANNEL_ID = "lela_daily_reminder";
     private static final String PREFS = "lela";
     private static final String KEY_ENABLED = "reminder_enabled";
+    private static final int REMINDER_HOUR = 18; // 6:00 PM
     private static final int REQ_CODE = 1001;
     private static final int NOTIF_ID = 2001;
+    private static final int CONFIRM_NOTIF_ID = 2002;
 
     @Override
     public void onReceive(Context context, Intent intent) {
         if (intent == null) return;
         String action = intent.getAction();
-        if (Intent.ACTION_BOOT_COMPLETED.equals(action)) {
+        if (Intent.ACTION_BOOT_COMPLETED.equals(action)
+                || Intent.ACTION_MY_PACKAGE_REPLACED.equals(action)) {
             if (isEnabled(context)) schedule(context);
             return;
         }
         if (ACTION_REMINDER.equals(action) && isEnabled(context)) {
-            showNotification(context);
+            showNotification(context, NOTIF_ID,
+                    context.getString(R.string.reminder_notif_title),
+                    context.getString(R.string.reminder_notif_text));
+            schedule(context);
         }
     }
 
@@ -60,19 +67,26 @@ public class ReminderReceiver extends BroadcastReceiver {
         AlarmManager am = (AlarmManager) c.getSystemService(Context.ALARM_SERVICE);
         if (am == null) return;
         Calendar cal = Calendar.getInstance();
-        cal.set(Calendar.HOUR_OF_DAY, 19);
+        cal.set(Calendar.HOUR_OF_DAY, REMINDER_HOUR);
         cal.set(Calendar.MINUTE, 0);
         cal.set(Calendar.SECOND, 0);
+        cal.set(Calendar.MILLISECOND, 0);
         if (cal.getTimeInMillis() <= System.currentTimeMillis()) {
             cal.add(Calendar.DAY_OF_YEAR, 1);
         }
-        am.setInexactRepeating(AlarmManager.RTC_WAKEUP, cal.getTimeInMillis(),
-                AlarmManager.INTERVAL_DAY, pendingIntent(c));
+        AlarmManagerCompat.setAndAllowWhileIdle(am, AlarmManager.RTC_WAKEUP,
+                cal.getTimeInMillis(), pendingIntent(c));
     }
 
     public static void cancel(Context c) {
         AlarmManager am = (AlarmManager) c.getSystemService(Context.ALARM_SERVICE);
         if (am != null) am.cancel(pendingIntent(c));
+    }
+
+    public static void showEnabledNotification(Context c) {
+        showNotification(c, CONFIRM_NOTIF_ID,
+                c.getString(R.string.menu_reminder),
+                c.getString(R.string.reminder_on));
     }
 
     private static PendingIntent pendingIntent(Context c) {
@@ -82,7 +96,7 @@ public class ReminderReceiver extends BroadcastReceiver {
                 PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
     }
 
-    private static void showNotification(Context c) {
+    private static void showNotification(Context c, int notifId, String title, String text) {
         if (Build.VERSION.SDK_INT >= 33 && ContextCompat.checkSelfPermission(c, Manifest.permission.POST_NOTIFICATIONS)
                 != PackageManager.PERMISSION_GRANTED) {
             return;
@@ -101,10 +115,10 @@ public class ReminderReceiver extends BroadcastReceiver {
 
         NotificationCompat.Builder b = new NotificationCompat.Builder(c, CHANNEL_ID)
                 .setSmallIcon(R.drawable.ic_alarm)
-                .setContentTitle(c.getString(R.string.reminder_notif_title))
-                .setContentText(c.getString(R.string.reminder_notif_text))
+                .setContentTitle(title)
+                .setContentText(text)
                 .setAutoCancel(true)
                 .setContentIntent(tap);
-        nm.notify(NOTIF_ID, b.build());
+        nm.notify(notifId, b.build());
     }
 }

@@ -15,6 +15,7 @@ public class App extends Application {
     public void onCreate() {
         super.onCreate();
         ThemeHelper.apply(this);
+        if (ReminderReceiver.isEnabled(this)) ReminderReceiver.schedule(this);
         // Warm up / seed the SQLite database off the main thread on startup
         runAsync(() -> new DBHelper(this).getReadableDatabase());
     }
