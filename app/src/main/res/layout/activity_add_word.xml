@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/add_title"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/topic_label" />
+
+        <Spinner
+            android:id="@+id/spTopic"
+            android:layout_width="204dp"
+            android:layout_height="48dp" />
+
+        <EditText
+            android:id="@+id/etEnglish"
+            android:layout_width="204dp"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_english"
+            android:importantForAutofill="no"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/etAmharic"
+            android:layout_width="204dp"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_amharic"
+            android:importantForAutofill="no"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/etAwngi"
+            android:layout_width="204dp"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_awngi"
+            android:importantForAutofill="no"
+            android:inputType="text" />
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="211dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:foregroundTint="@color/accent"
+            android:text="@string/save"
+            android:textColorHint="#BF9B58" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="text_main">#212121</color>
+    <color name="text_sub">#546E7A</color>
+    <color name="text_accent">#00796B</color>
+    <color name="text_dark_accent">#004D40</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="box_face">#FAFAFA</color>
+    <color name="box_stroke">#607D8B</color>
+    <color name="suggest_stroke">#B0BEC5</color>
+</resources>
